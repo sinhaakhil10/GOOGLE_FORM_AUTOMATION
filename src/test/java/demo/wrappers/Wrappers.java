@@ -28,24 +28,17 @@ public class Wrappers {
     }
 
     public static void radioButton(ChromeDriver driver, String radioButtonText) {
-        try {
-            WebElement element = driver.findElement(By.xpath("//span[contains(@class,'OvPDhc') and contains(text(),'"
-                    + radioButtonText + "')]/../../..//div[@class='vd3tt']"));
-            element.click();
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+        wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//span[contains(@class,'OvPDhc') and contains(text(),'"+ radioButtonText + "')]/../../..//div[@class='vd3tt']")));
+        WebElement element = driver.findElement(By.xpath("//span[contains(@class,'OvPDhc') and contains(text(),'"+ radioButtonText + "')]/../../..//div[@class='vd3tt']"));
+        element.click();
     }
 
     public static void checkBox(ChromeDriver driver, String checkboxText) {
-        try {
-            WebElement element = driver.findElement(By.xpath("//span[contains(@class,'n5vBHf') and contains(text(),'"
-                    + checkboxText + "')]/../../preceding-sibling::div[contains(@id,'i')]"));
-            element.click();
-        } catch (Exception e) {
-            e.printStackTrace();
-
-        }
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+        wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//span[contains(@class,'n5vBHf') and contains(text(),'"+ checkboxText + "')]/../../preceding-sibling::div[contains(@id,'i')]")));
+        WebElement element = driver.findElement(By.xpath("//span[contains(@class,'n5vBHf') and contains(text(),'"+ checkboxText + "')]/../../preceding-sibling::div[contains(@id,'i')]"));
+        element.click();
     }
 
     public static void dropDownClick(ChromeDriver driver, String dropDownText) {

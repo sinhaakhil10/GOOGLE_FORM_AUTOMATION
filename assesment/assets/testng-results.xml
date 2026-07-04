@@ -2,20 +2,20 @@
 <testng-results total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-04T12:26:34Z" name="Test Suite for Buildout" finished-at="2026-07-04T12:27:09Z" duration-ms="35418">
+  <suite started-at="2026-07-04T12:52:57Z" name="Test Suite for Buildout" finished-at="2026-07-04T12:53:31Z" duration-ms="34550">
     <groups>
     </groups>
-    <test started-at="2026-07-04T12:26:34Z" name="Test Cases for Buildout" finished-at="2026-07-04T12:27:09Z" duration-ms="35418">
+    <test started-at="2026-07-04T12:52:57Z" name="Test Cases for Buildout" finished-at="2026-07-04T12:53:31Z" duration-ms="34550">
       <class name="demo.TestCases">
-        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@a202ccb]" started-at="2026-07-04T17:56:34Z" name="startBrowser" finished-at="2026-07-04T17:56:36Z" duration-ms="2221" status="PASS">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@a202ccb]" started-at="2026-07-04T18:22:57Z" name="startBrowser" finished-at="2026-07-04T18:22:59Z" duration-ms="2097" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- startBrowser -->
-        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@a202ccb]" started-at="2026-07-04T17:56:36Z" name="testCase01" finished-at="2026-07-04T17:56:59Z" duration-ms="23009" status="PASS">
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@a202ccb]" started-at="2026-07-04T18:22:59Z" name="testCase01" finished-at="2026-07-04T18:23:21Z" duration-ms="22239" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase01 -->
-        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@a202ccb]" started-at="2026-07-04T17:56:59Z" name="endTest" finished-at="2026-07-04T17:57:09Z" duration-ms="10186" status="PASS">
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@a202ccb]" started-at="2026-07-04T18:23:21Z" name="endTest" finished-at="2026-07-04T18:23:31Z" duration-ms="10211" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- endTest -->
