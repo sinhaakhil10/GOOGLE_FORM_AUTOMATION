@@ -1,6 +1,6 @@
 package demo.wrappers;
 
-
+import java.time.Duration;
 import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
@@ -9,6 +9,8 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.WebDriverWait;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 
 
 public class Wrappers {
@@ -47,14 +49,10 @@ public class Wrappers {
     }
 
     public static void dropDownClick(ChromeDriver driver, String dropDownText) {
-        try {
-            WebElement element = driver
-                    .findElement(By.xpath("//div[contains(@class,'QXL7Te')]//span[text()='"+dropDownText+"']"));
+            WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
+            wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div[contains(@class,'QXL7Te')]//span[text()='"+dropDownText+"']")));
+            WebElement element = driver.findElement(By.xpath("//div[contains(@class,'QXL7Te')]//span[text()='"+dropDownText+"']"));
             element.click();
-
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
     }
 
     public static void clickOnElement(ChromeDriver driver, WebElement element) {
